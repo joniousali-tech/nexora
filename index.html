@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d1b">
+<meta name="description" content="نکسورا؛ ابزارهای آنلاین تبدیل واحد، نرخ ارز، قیمت جهانی طلا و ابزارهای روزمره">
+<title>NEXORA — جعبه ابزار دیجیتال</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#"><span class="brand-mark">N</span><span><b>NEXORA</b><small>جعبه ابزار دیجیتال</small></span></a>
+  <div class="side-label">منوی اصلی</div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="home"><i>⌂</i> نمای کلی</button>
+    <button class="nav-item" data-page="converter"><i>⇄</i> تبدیل واحدها</button>
+    <button class="nav-item" data-page="currency"><i>＄</i> تبدیل ارز</button>
+    <button class="nav-item" data-page="markets"><i>◈</i> بازارهای جهانی</button>
+    <button class="nav-item" data-page="calculator"><i>＋</i> ماشین حساب</button>
+    <button class="nav-item" data-page="date"><i>▦</i> ابزار تاریخ</button>
+    <button class="nav-item" data-page="texttools"><i>✎</i> ابزار متن</button>
+    <button class="nav-item" data-page="workspace"><i>☷</i> یادداشت و کارها</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="status-dot"></div><span>سرویس‌ها آماده‌اند</span><small>نسخه ۱.۰.۰</small></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-menu" id="mobileMenu">☰</button><div><div class="eyebrow" id="todayLabel">داشبورد هوشمند</div><h1 id="pageTitle">خوش اومدی به نکسورا <span>✦</span></h1></div><div class="top-actions"><div class="live-pill"><span></span> داده‌های آنلاین</div><button class="icon-btn" id="themeBtn" title="تغییر تم">☼</button></div></header>
+<section class="page active" id="page-home">
+  <div class="hero"><div class="hero-copy"><div class="chip">✦ SMART TOOLBOX / 2026</div><h2>هر ابزاری که لازم داری،<br><em>همین‌جاست.</em></h2><p>از تبدیل واحد و ارز تا بازارهای جهانی، محاسبات سریع و ابزارهای کاربردی روزمره.</p><button class="primary-btn" data-goto="converter">شروع استفاده <span>←</span></button></div><div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-glass"><div class="mini-top"><span>NEXORA CORE</span><b>● LIVE</b></div><div class="hero-symbol">✳</div><div class="hero-lines"><i></i><i></i><i></i></div><div class="hero-foot">ONE PLACE. INFINITE TOOLS.</div></div></div></div>
+  <div class="section-head"><div><div class="eyebrow">LIVE OVERVIEW</div><h3>نمای بازار</h3></div><button class="text-btn" data-goto="markets">مشاهده همه ←</button></div>
+  <div class="market-grid">
+    <article class="market-card"><div class="market-top"><span class="coin gold">Au</span><span class="tag">طلای جهانی</span></div><div class="muted">هر اونس طلا · USD</div><strong id="homeGold">در حال دریافت...</strong><div class="market-foot"><span class="live-dot"></span><small id="goldStamp">اتصال به منبع قیمت</small></div></article>
+    <article class="market-card"><div class="market-top"><span class="coin dollar">$</span><span class="tag">ارز مرجع</span></div><div class="muted">۱ دلار آمریکا به یورو</div><strong id="homeEur">در حال دریافت...</strong><div class="market-foot"><span class="live-dot"></span><small id="fxStamp">نرخ مرجع روزانه</small></div></article>
+    <article class="market-card"><div class="market-top"><span class="coin silver">Ag</span><span class="tag">نقره جهانی</span></div><div class="muted">هر اونس نقره · USD</div><strong id="homeSilver">در حال دریافت...</strong><div class="market-foot"><span class="live-dot"></span><small>قیمت لحظه‌ای منبع</small></div></article>
+  </div>
+  <div class="section-head"><div><div class="eyebrow">QUICK ACCESS</div><h3>دسترسی سریع</h3></div></div>
+  <div class="quick-grid">
+    <button class="quick-card" data-goto="converter"><span>⇄</span><b>تبدیل واحد</b><small>طول، وزن، دما و بیشتر</small></button>
+    <button class="quick-card" data-goto="currency"><span>＄</span><b>تبدیل ارز</b><small>بیش از ۱۶۰ ارز مرجع</small></button>
+    <button class="quick-card" data-goto="calculator"><span>⌗</span><b>ماشین حساب</b><small>محاسبات سریع روزانه</small></button>
+    <button class="quick-card" data-goto="texttools"><span>✎</span><b>ابزار متن</b><small>شمارش و مرتب‌سازی متن</small></button>
+  </div>
+  <div class="notice"><span>ⓘ</span><div><b>درباره دقت اطلاعات بازار</b><p>قیمت طلا، قیمت جهانی هر اونس است. نرخ ارز از سرویس مرجع با به‌روزرسانی دوره‌ای دریافت می‌شود و لزوماً معادل نرخ بازار آزاد یا قیمت خریدوفروش صرافی‌ها نیست.</p></div></div>
+</section>
+<section class="page" id="page-converter">
+ <div class="page-intro"><div class="eyebrow">CONVERSION LAB</div><h2>آزمایشگاه تبدیل واحد</h2><p>واحد موردنظر را انتخاب کن و نتیجه را همان لحظه ببین.</p></div>
+ <div class="panel converter-panel"><div class="tabs" id="unitTabs"><button class="tab active" data-unit="length">طول</button><button class="tab" data-unit="weight">وزن</button><button class="tab" data-unit="temperature">دما</button><button class="tab" data-unit="area">مساحت</button><button class="tab" data-unit="volume">حجم</button><button class="tab" data-unit="speed">سرعت</button><button class="tab" data-unit="time">زمان</button><button class="tab" data-unit="data">حافظه</button></div>
+ <div class="convert-layout"><div class="convert-box"><label>مقدار ورودی</label><input id="unitAmount" type="number" value="1" step="any"><select id="unitFrom"></select></div><button class="swap-btn" id="swapUnits">⇄</button><div class="convert-box result-box"><label>نتیجه تبدیل</label><output id="unitResult">۱</output><select id="unitTo"></select></div></div><div class="formula-line" id="unitHint">مقدار را تغییر بده تا نتیجه محاسبه شود.</div></div>
+ <div class="section-head"><div><div class="eyebrow">POPULAR</div><h3>تبدیل‌های پرکاربرد</h3></div></div><div class="tip-grid"><div class="tip-card"><b>۱ کیلومتر</b><span>۱۰۰۰ متر</span></div><div class="tip-card"><b>۱ کیلوگرم</b><span>۱۰۰۰ گرم</span></div><div class="tip-card"><b>۱ ساعت</b><span>۳۶۰۰ ثانیه</span></div><div class="tip-card"><b>۱ گیگابایت</b><span>۱۰۲۴ مگابایت</span></div></div>
+</section>
+<section class="page" id="page-currency">
+ <div class="page-intro"><div class="eyebrow">CURRENCY EXCHANGE</div><h2>تبدیل‌گر ارز</h2><p>محاسبه با نرخ مرجع آنلاین؛ داده‌ها ممکن است با تأخیر به‌روزرسانی شوند.</p></div>
+ <div class="panel"><div class="currency-convert"><div class="convert-box"><label>مبلغ</label><input id="fxAmount" type="number" value="100" min="0"><select id="fxFrom"></select></div><button class="swap-btn" id="fxSwap">⇄</button><div class="convert-box result-box"><label>مبلغ تبدیل‌شده</label><output id="fxResult">—</output><select id="fxTo"></select></div></div><div class="fx-rate" id="fxRate">در حال دریافت نرخ ارز...</div><div class="fx-meta" id="fxMeta"></div></div>
+ <div class="section-head"><div><div class="eyebrow">REFERENCE RATES</div><h3>چند نرخ منتخب در برابر دلار</h3></div><button class="text-btn" id="refreshFx">↻ بروزرسانی</button></div><div class="table-wrap"><table><thead><tr><th>ارز</th><th>نام</th><th>ارزش در برابر ۱ USD</th></tr></thead><tbody id="fxTable"><tr><td colspan="3">در حال دریافت...</td></tr></tbody></table></div>
+ <p class="source-note">منبع نرخ ارز: <a href="https://www.exchangerate-api.com/" target="_blank" rel="noopener">ExchangeRate-API</a> · نرخ مرجع این سرویس روزانه به‌روزرسانی می‌شود.</p>
+</section>
+<section class="page" id="page-markets">
+ <div class="page-intro"><div class="eyebrow">GLOBAL MARKETS</div><h2>نبض بازارهای جهانی</h2><p>قیمت لحظه‌ای فلزات منتخب و دارایی‌های دیجیتال، در صورت دسترسی به سرویس.</p></div>
+ <div class="market-grid wide"><article class="market-card"><div class="market-top"><span class="coin gold">Au</span><span class="tag">XAU / USD</span></div><div class="muted">طلای جهانی · هر اونس تروا</div><strong id="marketGold">—</strong><div class="market-foot" id="marketGoldTime">—</div></article><article class="market-card"><div class="market-top"><span class="coin silver">Ag</span><span class="tag">XAG / USD</span></div><div class="muted">نقره جهانی · هر اونس تروا</div><strong id="marketSilver">—</strong><div class="market-foot" id="marketSilverTime">—</div></article><article class="market-card"><div class="market-top"><span class="coin crypto">₿</span><span class="tag">BTC / USD</span></div><div class="muted">بیت‌کوین</div><strong id="marketBtc">—</strong><div class="market-foot" id="marketBtcTime">در انتظار پاسخ سرویس</div></article></div>
+ <div class="notice"><span>⚠</span><div><b>توجه مهم</b><p>این بخش ابزار اطلاع‌رسانی است، نه پیشنهاد خرید یا فروش. قیمت جهانی طلا با قیمت هر گرم طلای ۱۸ عیار در بازار ایران متفاوت است؛ اجرت، مالیات، حباب و نرخ ارز محلی در آن لحاظ نشده‌اند.</p></div></div><button class="primary-btn" id="refreshMarkets">↻ دریافت دوباره قیمت‌ها</button><p class="source-note">منابع: <a href="https://gold-api.com/" target="_blank" rel="noopener">Gold API</a> و <a href="https://www.coingecko.com/" target="_blank" rel="noopener">CoinGecko</a>.</p>
+</section>
+<section class="page" id="page-calculator">
+ <div class="page-intro"><div class="eyebrow">SMART CALCULATOR</div><h2>ماشین حساب</h2><p>محاسبات سریع با پشتیبانی از پرانتز و عملیات پایه.</p></div><div class="calculator panel"><div class="calc-screen"><small id="calcHistory">NEXORA CALCULATOR</small><output id="calcDisplay">0</output></div><div class="calc-keys" id="calcKeys"><button class="key utility" data-key="AC">AC</button><button class="key utility" data-key="(">(</button><button class="key utility" data-key=")">)</button><button class="key operator" data-key="÷">÷</button><button class="key" data-key="7">7</button><button class="key" data-key="8">8</button><button class="key" data-key="9">9</button><button class="key operator" data-key="×">×</button><button class="key" data-key="4">4</button><button class="key" data-key="5">5</button><button class="key" data-key="6">6</button><button class="key operator" data-key="−">−</button><button class="key" data-key="1">1</button><button class="key" data-key="2">2</button><button class="key" data-key="3">3</button><button class="key operator" data-key="+">+</button><button class="key utility" data-key="±">±</button><button class="key" data-key="0">0</button><button class="key" data-key=".">.</button><button class="key equal" data-key="=">=</button></div></div>
+</section>
+<section class="page" id="page-date">
+ <div class="page-intro"><div class="eyebrow">DATE & TIME TOOLS</div><h2>ابزار تاریخ و زمان</h2><p>اختلاف بین دو تاریخ و شمارش معکوس تا یک روز خاص.</p></div><div class="two-col"><div class="panel"><h3>محاسبه فاصله دو تاریخ</h3><label class="field-label">تاریخ شروع</label><input class="date-input" type="date" id="dateStart"><label class="field-label">تاریخ پایان</label><input class="date-input" type="date" id="dateEnd"><button class="primary-btn full" id="dateCalc">محاسبه فاصله</button><div class="date-result" id="dateResult">دو تاریخ را انتخاب کن.</div></div><div class="panel"><h3>ساعت و تاریخ امروز</h3><div class="clock" id="clock">--:--:--</div><div class="today-date" id="todayFull">در حال بارگذاری...</div><div class="clock-caption">زمان محلی دستگاه شما</div></div></div>
+</section>
+<section class="page" id="page-texttools">
+ <div class="page-intro"><div class="eyebrow">TEXT STUDIO</div><h2>استودیوی متن</h2><p>شمارش، پاک‌سازی فاصله‌ها و تبدیل حروف در یک محیط ساده.</p></div><div class="panel"><textarea id="textInput" class="text-area" placeholder="متن خودت را اینجا بنویس یا جای‌گذاری کن..."></textarea><div class="text-stats"><span>کلمات: <b id="wordCount">۰</b></span><span>کاراکتر: <b id="charCount">۰</b></span><span>بدون فاصله: <b id="charNoSpace">۰</b></span><span>خطوط: <b id="lineCount">۰</b></span></div><div class="tool-buttons"><button class="soft-btn" data-text="trim">حذف فاصله‌های اضافی</button><button class="soft-btn" data-text="upper">حروف بزرگ انگلیسی</button><button class="soft-btn" data-text="lower">حروف کوچک انگلیسی</button><button class="soft-btn" data-text="copy">کپی متن</button><button class="soft-btn danger" data-text="clear">پاک کردن</button></div></div></section>
+<section class="page" id="page-workspace">
+ <div class="page-intro"><div class="eyebrow">PERSONAL WORKSPACE</div><h2>میز کار شخصی</h2><p>یادداشت‌ها و کارهای روزانه‌ات را همین‌جا نگه دار. اطلاعات در مرورگر همین دستگاه ذخیره می‌شود.</p></div><div class="two-col"><div class="panel"><h3>افزودن کار جدید</h3><div class="task-entry"><input id="taskInput" placeholder="مثلاً: تمرین زبان"><button class="primary-btn" id="addTask">افزودن +</button></div><div id="taskList" class="task-list"></div></div><div class="panel"><h3>یادداشت سریع</h3><textarea id="noteInput" class="text-area note-area" placeholder="ایده‌ها و یادداشت‌هایت را بنویس..."></textarea><div class="save-row"><span id="noteStatus">ذخیره خودکار فعال است</span><button class="soft-btn" id="clearNote">پاک کردن یادداشت</button></div></div></div></section>
+<footer><span>© 2026 NEXORA</span><span>ساخته‌شده برای ساده‌تر کردن کارهای روزمره <b>✦</b></span><a href="https://www.exchangerate-api.com/" target="_blank" rel="noopener">Rates By Exchange Rate API</a></footer>
+</main></div><div class="toast" id="toast"></div><script src="app.js"></script></body></html>
